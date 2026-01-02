@@ -26,4 +26,7 @@ public class Building extends Graphic {
                 '}';
     }
 
+    public Building clone(){
+        return new Building(this.getHeightInPixels(), new BuildingType(this.getBuildingType().getType()));
+    }
 }
